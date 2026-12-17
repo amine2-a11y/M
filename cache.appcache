@@ -3,7 +3,6 @@ CACHE MANIFEST
 
 ./
 index.html
-amine-bg.jpg
 load.html
 load.html?payload=hen
 load.html?payload=hen&log=1
